@@ -1,0 +1,12 @@
+{
+  "name": "dsh-nprdda-pre",
+  "version": "0.1.1",
+  "description": "Draw, revise and verify editable NPR-DDA Pre geometry from DeepSeek Harness on Windows",
+  "license": "MIT",
+  "os": ["win32"],
+  "keywords": ["dsh-plugin", "deepseek-harness", "nprdda", "mcp", "geotechnical"],
+  "repository": { "type": "git", "url": "https://github.com/maximwong/dsh-nprdda-pre.git" },
+  "engines": { "dsh": ">=0.2.1-rc.2 <0.3.0" },
+  "files": ["cordis.patch.yml", "setup.ps1", "engine/*.py", "engine/requirements.txt", "engine/ribbon/*.png", "NOTICE"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

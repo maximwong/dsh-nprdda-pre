@@ -1,0 +1,15 @@
+- insert:
+    - id: mcp-nprdda-pre
+      name: '@deepseek-ai/dsh-mcp-client'
+      disabled: !!js process.platform !== 'win32'
+      config:
+        serverName: nprdda_pre
+        transport: stdio
+        command: !!js >-
+          (process.env.NPRDDA_HOME || process.env.LOCALAPPDATA + '/NPRDDA-Pre') + '/venv/Scripts/python.exe'
+        args: !!js >-
+          [(process.env.NPRDDA_HOME || process.env.LOCALAPPDATA + '/NPRDDA-Pre') + '/engine/server.py', 'serve']
+        env: !!js >-
+          ({PYTHONUTF8: '1', NPRDDA_HOME: process.env.NPRDDA_HOME || process.env.LOCALAPPDATA + '/NPRDDA-Pre'})
+        toolCallTimeoutMs: 240000
+        failOnStartupError: false

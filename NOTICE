@@ -1,0 +1,8 @@
+NPR-DDA and DeepSeek Harness are names of their respective products. This independent
+adapter requires a separately obtained installation of NPR-DDA S.2D-Pre V1.1.
+No NPR-DDA executables, manuals, project models, or account information are distributed.
+
+engine/ribbon/ consists of small control-label and icon reference crops from NPR-DDA
+Pre used for visual interoperability. The program's MIT license applies to the
+adapter source code. Any rights in the referenced NPR-DDA interface remain with
+their respective owners.
