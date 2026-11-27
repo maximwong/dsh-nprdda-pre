@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "title": {
+    "en": "NPR-DDA Pre",
+    "zh": "NPR-DDA 前处理"
+  },
+  "plugins": [
+    {
+      "name": "dsh-nprdda-pre",
+      "title": {
+        "en": "NPR-DDA Pre",
+        "zh": "NPR-DDA Pre 岩坡绘图"
+      },
+      "description": {
+        "en": "Draw and verify editable NPR-DDA slope geometry on Windows. Requires the local helper and the installed Chinese Pre V1.1.",
+        "zh": "通过 Windows 版 NPR-DDA Pre V1.1 绘制、另存并回读岩坡几何。需先配置本地执行器。"
+      },
+      "author": "maximwong",
+      "homepage": "https://github.com/maximwong/dsh-nprdda-pre#readme",
+      "repository": {
+        "url": "https://github.com/maximwong/dsh-nprdda-pre"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1795802732,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/maximwong/dsh-nprdda-pre",
+            "commit": "10b73c9dc0cced131b40f8ed80d4c69e002e2ad1"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
